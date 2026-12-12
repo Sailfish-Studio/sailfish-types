@@ -1,18 +1,26 @@
 {
   "compilerOptions": {
-    "noEmit": true,
+    "target": "ES2023",
+    "lib": [
+      "ES2023",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "bundler",
     "strict": true,
-    "target": "ES6",
-    "module": "CommonJS",
-    "esModuleInterop": true,
-    "noImplicitAny": true,
+    "noImplicitOverride": true,
+    "noFallthroughCasesInSwitch": true,
     "allowJs": true,
-    "checkJs": true
+    "checkJs": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": []
   },
-
   "include": [
     "types/**/*",
     "tests/**/*",
-    "index.d.ts"
+    "index.d.ts",
+    "typedoc.json"
   ]
 }
